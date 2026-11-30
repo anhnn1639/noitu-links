@@ -1,0 +1,35 @@
+# Từ bổ sung cho Nối Từ — app tự tải về (tối đa 1 lần/giờ khi mở app).
+# Cách dùng:
+#   - Mỗi dòng một từ ghép 2–6 tiếng, viết thường, có dấu. Ví dụ: phở bò
+#   - Muốn LOẠI một từ có sẵn khỏi game: thêm dấu trừ ở đầu. Ví dụ: -lũy tre
+#   - Dòng bắt đầu bằng # là ghi chú, app bỏ qua.
+#   - Sửa xong thì commit + push; máy người chơi nhận ở lần mở app sau.
+
+# Đợt 1 (30/11/2026): cụm đời thường còn thiếu trong kho gốc
+thư tình
+chè đậu
+phở bò
+lẩu thái
+đề thi
+cười tươi
+về quê
+bụng bầu
+môi son
+xăm mình
+gửi xe
+tan học
+tan làm
+bài kiểm tra
+cặp sách
+biển xanh
+hoa đào
+quả chín
+mẹ hiền
+chạy bộ
+dạo phố
+tết nguyên đán
+về nhà
+mạng xã hội
+gọi điện
+chơi game
+lướt mạng
