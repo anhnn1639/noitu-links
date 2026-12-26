@@ -1,3 +1,5 @@
+#!version 2026122602
+#!hash ee3281fc9635d471
 # Từ tiếng Anh bổ sung cho Nối Từ (app 1.1.2 trở lên tự tải). Mỗi dòng một từ a-z, 3-20 chữ.
 # "-từ" để loại một từ. "#!player": chỉ người chơi dùng. "#!all": máy cũng dùng (không lọc từ thô tục).
 #!player
@@ -892,3 +894,4 @@ zeus
 zimbabwe
 zurich
 #!all
+#!end 888
